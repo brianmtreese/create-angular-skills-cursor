@@ -1,59 +1,47 @@
-# CreateAngularSkillsCursor
+# Build Better Angular Workflows with Cursor Skills
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 19.2.24.
+A small Angular project that demonstrates how to use **custom Cursor Skills** to improve an Angular workflow.
 
-## Development server
+This repo includes examples for:
 
-To start a local development server, run:
+- generating an Angular component with a custom Cursor Skill
+- generating component unit tests with a second custom Cursor Skill
+- keeping those skills in the project so the workflow can be shared with a team
+
+## Included Skills
+
+- `.cursor/skills/angular-component-generator/`
+  Creates a component and wires it into the app based on the details you provide.
+
+- `.cursor/skills/add-component-unit-tests/`
+  Generates unit tests for an Angular component based on its implementation.
+
+## Demo Output
+
+This repo includes a sample `hello-world` component created with the component generator skill, along with its generated spec file.
+
+## Run the Project
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the dev server:
 
 ```bash
 ng serve
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+Then open http://localhost:4200/.
 
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
-```
-
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
+## Run Tests
 
 ```bash
 ng test
 ```
 
-## Running end-to-end tests
+## Notes
 
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+This project is meant to support a tutorial on building project-level Cursor Skills for Angular. The skills here are a starting point and can be refined to better match your team’s patterns, conventions, and architecture.
